@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Surprise ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="hearts">
+        <span>❤️</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>💖</span>
+        <span>💘</span>
+        <span>🌸</span>
+        <span>💞</span>
+        
+    </div>
+
+    <div class="container">
+
+        <h1 id="mainTitle"></h1>
+
+        <p>I have something special for you...</p>
+
+        <button onclick="showMessage()">
+            Open Your Surprise 💌
+        </button>
+
+        <h2 id="message"></h2>
+
+        <div class="question">
+            <h2>Would you like to know a little secret? 💌</h2>
+
+            <button onclick="secretYes()">
+                Yes! ❤️
+            </button>
+
+            <button onclick="secretLater()" class="later">
+                Maybe Later 🙈
+            </button>
+        </div>
+
+        <div id="surpriseCard" class="surprise-card">
+
+            <div class="big-heart">💖</div>
+
+            <p class="special-label">A MESSAGE FOR</p>
+
+            <h2>Someone Special ✨</h2>
+
+            <p>
+                Some people make the world brighter
+                just by being in it.
+            </p>
+
+            <p>
+                And you are one of them! 🌷
+            </p>
+
+            <div class="ending">
+                Stay happy. Keep smiling. ❤️
+            </div>
+
+            <div class="envelope" onclick="openEnvelope()">
+                <div class="envelope-icon">💌</div>
+                <p>Tap to open your little letter</p>
+            </div>
+
+            <div id="letter" class="letter">
+                <h3>A Little Note 🌷</h3>
+
+                <p>
+                    Just a reminder that you deserve
+                    all the happiness in the world.
+                </p>
+
+                <p>Keep being wonderful! ❤️</p>
+
+                <button onclick="finalSurprise()" class="final-btn">
+                    One More Surprise? ✨
+                </button>
+
+                <div id="finalMessage" class="final-message">
+                    <div class="final-heart">💖</div>
+
+                    <h2>For Someone Special</h2>
+
+                    <p>
+                        Maybe this is just a little website,
+                        but I hope it brings a little smile
+                        to your day. 🌷
+                    </p>
+
+                    <h3>Keep Smiling! ❤️</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
